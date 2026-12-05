@@ -64,6 +64,20 @@ body {
   flex-direction: column;
   box-sizing: border-box;
 }
+.card-button {
+  padding: 14px 30px;
+  background-color: black;
+  color: white;
+  font-weight: 500;
+  border: 1px solid white;
+  cursor: pointer;
+  border-radius: 15px;
+  font-size: 15px;
+}
+.visited-country{
+  background-color: teal;
+  color: black;
+}
 
 h1,
 h2 {
